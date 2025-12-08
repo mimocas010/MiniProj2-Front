@@ -2,7 +2,7 @@ const Animal = require('../models/animal.model');
 const {
     validationResult
 } = require('express-validator');
-const AnimalMessages = require("../messages/animal.messages");
+const AnimalMessages = require("../models/messages/animal.messages.js");
 
 exports.get = (req, res) => {
 

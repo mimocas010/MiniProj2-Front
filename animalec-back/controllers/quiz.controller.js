@@ -2,7 +2,7 @@ const Quiz = require('../models/quiz.model');
 const {
     validationResult
 } = require('express-validator');
-const QuizMessages = require("../messages/quiz.messages");
+const QuizMessages = require("../models/messages/quiz.messages");
 
 exports.get = (req, res) => {
 

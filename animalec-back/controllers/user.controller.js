@@ -2,7 +2,7 @@ const User = require('../models/user.model');
 const {
     validationResult
 } = require('express-validator');
-const UserMessages = require("../messages/user.messages");
+const UserMessages = require("../models/messages/user.messages");
 const JWT = require("jsonwebtoken");
 const CONFIG = require("../config/config");
 const Animal = require("../models/animal.model");

@@ -1,5 +1,5 @@
 const UserLeveL = require("../models/userlevel.model");
-const UserLevelMessages = require("../messages/userlevel.messages");
+const UserLevelMessages = require("../models/messages/userlevel.messages");
 const {
     validationResult
 } = require('express-validator');

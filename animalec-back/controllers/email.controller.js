@@ -2,7 +2,7 @@ const fs = require("fs");
 const Handlebars = require("handlebars");
 const Nodemailer = require("nodemailer");
 const CONFIG = require("../config/config");
-const EmailMessages = require("../messages/email.messages");
+const EmailMessages = require("../models/messages/email.messages");
 
 exports.send = (req, res) => {
 
