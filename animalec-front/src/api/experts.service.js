@@ -1,6 +1,6 @@
-import API_URL from './config.js'
+import API_URL from './config.js';
 
-export const expertService = {
+export const expertsService = {
   async getExperts(token) {
     const response = await fetch(`${API_URL}/experts`, {
       method: "GET",
@@ -9,12 +9,8 @@ export const expertService = {
         'Authorization': token
       }
     });
-
-    if (response.ok) {
-      return await response.json();
-    } else {
-      throw Error(handleResponses(response.status));
-    }
+    if (response.ok) return await response.json();
+    throw Error(handleResponses(response.status));
   },
 
   async addExpert(token, payload) {
@@ -26,12 +22,8 @@ export const expertService = {
       },
       body: JSON.stringify(payload)
     });
-
-    if (response.ok) {
-      return await response.json();
-    } else {
-      throw Error(handleResponses(response.status));
-    }
+    if (response.ok) return await response.json();
+    throw Error(handleResponses(response.status));
   },
 
   async editExpert(token, payload) {
@@ -43,12 +35,8 @@ export const expertService = {
       },
       body: JSON.stringify(payload)
     });
-
-    if (response.ok) {
-      return await response.json();
-    } else {
-      throw Error(handleResponses(response.status));
-    }
+    if (response.ok) return await response.json();
+    throw Error(handleResponses(response.status));
   },
 
   async removeExpert(token, id) {
@@ -59,26 +47,20 @@ export const expertService = {
         'Authorization': token
       }
     });
-
-    if (response.ok) {
-      return await response.json();
-    } else {
-      throw Error(handleResponses(response.status));
-    }
+    if (response.ok) return await response.json();
+    throw Error(handleResponses(response.status));
   }
 };
 
 function handleResponses(code) {
-  let message = "";
   switch (code) {
     case 401:
-      message = "Não está autorizado a executar esta ação!";
-      break;
+      return "Não está autorizado a executar esta ação!";
+    case 406:
+      return "Dados inválidos (verifique os campos).";
     default:
-      message = "Mensagem desconhecida";
-      break;
+      return `Erro inesperado (código ${code}).`;
   }
-  return message;
 }
 
-export default expertService;
+export default expertsService;

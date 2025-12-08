@@ -16,7 +16,7 @@
           </b-card-group>
           <b-card-group deck class="mt-3">
             <AdminOptionBox routeName="listSponsors" iconName="hand-holding-heart" title="Sponsors"/>
-            <AdminOptionBox routeName="Experts" iconName="user-graduate" title="Experts"/>
+            <AdminOptionBox routeName="listExperts" iconName="user-graduate" title="Experts"/>
           </b-card-group>
         </b-col>
         <b-col cols="4"></b-col>

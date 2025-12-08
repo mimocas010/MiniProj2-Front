@@ -142,20 +142,19 @@ const routes = [
     },
   },
   {
-    path: "/experts",
-    name: "experts",
+    path: "/listExperts",
+    name: "listExperts",
     component: () => import("@/views/experts/ListExperts.vue"),
-    meta: {
-      rule: "user",
-    },
   },
   {
-    path: "/experts/:expertId",
-    name: "expert",
-    component: () => import("@/views/Expert.vue"),
-    meta: {
-      rule: "user",
-    },
+    path: "/admin/experts/add",
+    name: "addExpert",
+    component: () => import("@/views/experts/AddExpert.vue"),
+  },
+  {
+    path: "/admin/experts/:expertId",
+    name: "editExpert",
+    component: () => import("@/views/experts/EditExpert.vue"),
   },
 
   {
